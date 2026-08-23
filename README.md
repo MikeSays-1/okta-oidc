@@ -1,5 +1,5 @@
 <p align="center">
-<img src="images/okta-logo-banner.jpg">
+<img src="images/okta-logo-banner.jpg" width="400px">
 
 </p>
 
