@@ -1,6 +1,5 @@
 <p align="center">
-
-<img src="images/okta-logo.png" width="400" />
+<img src="images/okta-logo-banner.jpg">
 
 </p>
 
@@ -12,7 +11,7 @@ In this lab, we configured and tested an OpenID Connect (OIDC) application integ
 <h2>Environments and Technologies Used</h2>
 
 <p align="left">
-<img src="images/okta-icon.jpeg" width="50" />
+<img src="images/okta-icon.jpeg" width="50px">
 </p>
 
 - Okta Identity Cloud
